@@ -1,5 +1,4 @@
-# Project Description And Functionalities
-## Core Concepts
+# Core Concepts
 Programmers will take this list for granted. For me this is all new, so lest I not forget:
 * Sharing is key - Limit additional libraries, but don't re-invent all and everything. It's an ongoing battle...
 * Concepts are made modular with the eye on re-utilization.
@@ -9,5 +8,5 @@ Programmers will take this list for granted. For me this is all new, so lest I n
 ** Example use case
 ** Limitations
 
-## Project Description
+# Project Description
 To be completed...
